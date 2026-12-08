@@ -11,16 +11,24 @@
 \urlstyle{same}
 \raggedbottom
 
-\newcommand{\cvsection}[1]{\par\addvspace{8pt}%
+\newcommand{\cvsection}[1]{\par\addvspace{6pt}%
   {\large\bfseries\color{navy}#1}\par\vspace{-6pt}%
   {\color{navy}\rule{\linewidth}{0.45pt}}\par}
 \newcommand{\position}[4]{\textbf{#1}\hfill #2\\#3\hfill #4\par}
+\definecolor{publicationmuted}{HTML}{46576A}
+\definecolor{publicationtint}{HTML}{EAF1F8}
 \newcommand{\paper}[3]{%
   \begin{samepage}
-  \textbf{#1}\\#2\\\textit{#3}\par
-  \end{samepage}}
+  \raggedright
+  \setlength{\parskip}{0pt}
+  {\hypersetup{urlcolor=black}\bfseries #1}\par\nobreak
+  {\small\color{publicationmuted}#2\par}\nobreak
+  {\small #3\par}
+  \end{samepage}\addvspace{1pt}}
 \newcommand{\wm}{\textbf{Wenyi Mo}}
 \newcommand{\venue}[1]{\textcolor{navy}{\textnormal{\textbf{#1}}}}
+\newcommand{\pubvenue}[1]{%
+  {\setlength{\fboxsep}{1.2pt}\colorbox{publicationtint}{\venue{\strut #1}}}}
 
 \begin{document}
 \begin{center}
@@ -47,51 +55,62 @@ GPA: 3.92/4.0. China National Scholarship (top 1\%).
 \cvsection{Publications}
 \paper{\href{https://neurips.cc/virtual/2026/poster/154511}{Learning Preference Representations for Preference-Conditioned Image Generation}}
   {\wm{}, Tianyu Zhang, Yalong Bai, Ligong Han, Ying Ba, Dimitris N. Metaxas}
-  {\venue{NeurIPS 2026} (main-track poster) \enspace|\enspace Multimodal Preference Learning \quad \href{https://prefgen.github.io/}{[project]} \enspace \href{https://huggingface.co/datasets/wenyii/PrefBench}{[dataset]}}
+  {\pubvenue{NeurIPS 2026} (main-track poster) \enspace|\enspace Multimodal Preference Learning \quad \href{https://prefgen.github.io/}{[project]} \enspace \href{https://huggingface.co/datasets/wenyii/PrefBench}{[dataset]}}
 
 \paper{Answer Agreement Is Not State Integrity: A Benchmark for Silent State Corruption in Visual Agents}
   {\wm{}, Dimitris N. Metaxas}
-  {\venue{WACV 2027} (accepted) \enspace|\enspace Visual Agents \& Reliability \quad \href{https://wacv.thecvf.com/Conferences/2027/AcceptedPapers}{[conference listing]} \enspace \href{https://github.com/Mowenyii/PathBench}{[code]}}
+  {\pubvenue{WACV 2027} (accepted) \enspace|\enspace Visual Agents \& Reliability \quad \href{https://wacv.thecvf.com/Conferences/2027/AcceptedPapers}{[conference listing]} \enspace \href{https://github.com/Mowenyii/PathBench}{[code]}}
+
+\paper{Calling Is Not Using: Do Post-Training Gains Increase Dependence on Tool Returns?}
+  {\wm{}, Qilong Zhangli, Xingjian Zhang, Bo Yuan, Mingyang Zhang, Di Liu, Dimitris N. Metaxas}
+  {\textit{\textcolor{publicationmuted}{Under review}}}
+
+\paper{Chorus: Unified Human Behavior Prediction from Visual Context}
+  {\wm{}, Qilong Zhangli, Dimitris N. Metaxas}
+  {\textit{\textcolor{publicationmuted}{Under review}}}
 
 \paper{\href{https://proceedings.mlr.press/v306/ba26a.html}{Pareto-Guided Optimal Transport for Multi-Reward Alignment}}
   {Ying Ba, Tianyu Zhang, Mohan Zhou, Yalong Bai, \wm{}, Guiwei Zhang, Bing Su, Ji-Rong Wen}
-  {\venue{ICML 2026} \enspace|\enspace Reward Modeling \& Optimization}
+  {\pubvenue{ICML 2026} \enspace|\enspace Reward Modeling \& Optimization}
 
 \paper{\href{https://arxiv.org/abs/2507.19002}{Enhancing Reward Models for High-quality Image Generation: Beyond Text-Image Alignment}}
   {Ying Ba, Tianyu Zhang, Yalong Bai, \wm{}, Tao Liang, Bing Su, Ji-Rong Wen}
-  {\venue{ICCV 2025} \quad \href{https://github.com/BarretBa/ICTHP}{[code]}}
+  {\pubvenue{ICCV 2025} \quad \href{https://github.com/BarretBa/ICTHP}{[code]}}
 
 \paper{\href{https://arxiv.org/abs/2411.19652}{Uniform Attention Maps: Boosting Image Fidelity in Reconstruction and Editing}}
   {\wm{}, Tianyu Zhang, Yalong Bai, Bing Su, Ji-Rong Wen}
-  {\venue{WACV 2025} \quad \href{https://github.com/Mowenyii/Uniform-Attention-Maps}{[code]}}
+  {\pubvenue{WACV 2025} \quad \href{https://github.com/Mowenyii/Uniform-Attention-Maps}{[code]}}
 
 \paper{\href{https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4909583}{Supporting Vision-Language Model Inference with Causality-pruning Knowledge Prompt}}
   {Jiangmeng Li, \wm{}, Fei Song, Chuxiong Sun, Wenwen Qiang, Bing Su, Changwen Zheng}
-  {\venue{Neural Networks 2025} \quad \href{https://github.com/Mowenyii/CPKP}{[code]}}
+  {\pubvenue{Neural Networks 2025} \quad \href{https://github.com/Mowenyii/CPKP}{[code]}}
 
+\newpage
+\setlength{\parskip}{1pt}
+\linespread{0.94}\selectfont
+{\small\bfseries\color{navy}Publications continued}\par\smallskip
 \paper{\href{https://openaccess.thecvf.com/content/CVPR2024/papers/Mo_Dynamic_Prompt_Optimizing_for_Text-to-Image_Generation_CVPR_2024_paper.pdf}{Dynamic Prompt Optimizing for Text-to-Image Generation}}
   {\wm{}, Tianyu Zhang, Yalong Bai, Bing Su, Ji-Rong Wen, Qing Yang}
-  {\venue{CVPR 2024} \quad \href{https://github.com/Mowenyii/PAE}{[code]}}
+  {\pubvenue{CVPR 2024} \quad \href{https://github.com/Mowenyii/PAE}{[code]}}
 
 \paper{\href{https://papers.neurips.cc/paper_files/paper/2022/file/fb575ab4d882a4c734641155a5f30911-Paper-Conference.pdf}{MetaMask: Revisiting Dimensional Confounder for Self-Supervised Learning}}
   {Jiangmeng Li*, Wenwen Qiang*, Yanan Zhang, \wm{}, Changwen Zheng, Bing Su, Hui Xiong}
-  {\venue{NeurIPS 2022} (spotlight) \quad \href{https://github.com/jiangmengli/metamask}{[code]}}
+  {\pubvenue{NeurIPS 2022} (spotlight) \quad \href{https://github.com/jiangmengli/metamask}{[code]}}
 
-\newpage
-\setlength{\parskip}{3pt}
 \cvsection{Workshop Papers}
 \paper{\href{https://openreview.net/forum?id=9ubANup3Ys}{Discriminative Multimodal Preference Models as Guidance for Personalized Image Generation}}
   {\wm{}*, Ying Ba*, Tianyu Zhang*, Yalong Bai, Dimitris N. Metaxas}
-  {\venue{ICLR 2026 Workshop} \quad \href{https://learn-user-pref.github.io/}{[project]}}
+  {\pubvenue{ICLR 2026 Workshop} \quad \href{https://learn-user-pref.github.io/}{[project]}}
 
 \paper{\href{https://openreview.net/forum?id=fEBJNi8oBn}{Strong Reward Only: Pareto-Guided Multi-Reward Optimization}}
   {Ying Ba, Tianyu Zhang, Mohan Zhou, \wm{}, Yalong Bai}
-  {\venue{ICLR 2026 Workshop}}
+  {\pubvenue{ICLR 2026 Workshop}}
 
 {\small * Equal contribution.}
 
 \cvsection{Research Experience}
 \position{Meta}{Menlo Park, CA}{Research Scientist Intern}{May -- Nov. 2026}
+Mentor: Qilong Zhangli. Studied how post-training affects language models’ reliance on tool outputs.
 
 \position{In2X}{Beijing, China}{Research Intern}{Mar. 2024 -- Sep. 2025}
 Mentors: Tianyu Zhang and Yalong Bai. Studied preference-conditioned image generation with multimodal large language models.
