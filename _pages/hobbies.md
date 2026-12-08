@@ -2,58 +2,51 @@
 permalink: /hobbies/
 title: "Hobbies"
 author_profile: false
+hobbies_page: true
 ---
 
 <div class="hobbies-page" markdown="1">
 
-# 🎨 Hobbies
+<header class="hobbies-hero">
+  <img src="{{ '/images/hobbies-hike.jpg' | relative_url }}" alt="Wenyi hiking between steep canyon walls" width="900" height="1200" fetchpriority="high">
+  <div class="hobbies-hero__body" markdown="1">
 
-<div class="hobbies-lead" markdown="1">
-Outside research I spend time on **games**, **anime and manga**, **music**, **film**, and **hiking**.
+# Hobbies
+
+I’m from Guangdong, China, and I also speak Cantonese. Outside the lab, I enjoy hiking, games, films, visual art, music, anime, and manga.
+
+Some of my favorite places to hike are [the Great Wall](https://en.wikipedia.org/wiki/Great_Wall_of_China), [Diamond Head](https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/), [Yosemite](https://www.nps.gov/yose/index.htm), [the Taihang Mountains](https://en.wikipedia.org/wiki/Taihang_Mountains), and [Enshi Grand Canyon](https://en.wikipedia.org/wiki/Enshi_Grand_Canyon).
+
 </div>
+</header>
 
 <div class="hobby-grid">
 
-<div class="hobby-card" markdown="1">
-### 🎮 Video games
-I use **[Steam](https://store.steampowered.com/)** for PC games. I play the **[Rusty Lake](https://www.rustylake.com/)** series and **[Stardew Valley](https://www.stardewvalley.net/)**.
-</div>
+<section class="hobby-card" markdown="1">
+## Video games
 
-<div class="hobby-card" markdown="1">
-### 🎬 Film
-Film log: [Letterboxd](https://letterboxd.com/peanutmilk030/films/).
-</div>
-
-<!-- <div class="hobby-card" markdown="1">
-### 📺 Anime & manga
-I watch **anime** and read **manga**. Series I follow include ***[Puella Magi Madoka Magica](https://en.wikipedia.org/wiki/Puella_Magi_Madoka_Magica)*** (魔法少女まどか☆マギカ) and ***[Love Live!](https://en.wikipedia.org/wiki/Love_Live!)***.
-</div> -->
-
-<!-- <div class="hobby-card" markdown="1">
-### 🎵 Music
-I listen to [David Tao](https://en.wikipedia.org/wiki/David_Tao), [Utada Hikaru](https://en.wikipedia.org/wiki/Utada_Hikaru), [Erik Satie](https://historia-arte.com/obras/un-bohemio-erik-satie-en-su-estudio), [Ryuichi Sakamoto](https://en.wikipedia.org/wiki/Ryuichi_Sakamoto), and **[Hatsune Miku](https://en.wikipedia.org/wiki/Hatsune_Miku)** / **[Vocaloid](https://en.wikipedia.org/wiki/Vocaloid)** music.
-</div> -->
+I especially enjoy the puzzles of [Rusty Lake](https://www.rustylake.com/) and the slower pace of [Stardew Valley](https://www.stardewvalley.net/).
 
 
+</section>
 
+<section class="hobby-card" markdown="1">
+## Film
 
-<div class="hobby-card" markdown="1">
-### 🖼️ Visual arts
-Artists whose work I look at often: [Suzanne Valadon](https://en.wikipedia.org/wiki/Suzanne_Valadon), [Edward Hopper](https://historia-arte.com/artistas/edward-hopper), [Vincent van Gogh](https://en.wikipedia.org/wiki/Vincent_van_Gogh), and [Caravaggio](https://en.wikipedia.org/wiki/Caravaggio).
-</div>
+I keep a diary of what I watch on [Letterboxd](https://letterboxd.com/peanutmilk030/films/).
+</section>
 
+<section class="hobby-card" markdown="1">
+## Visual arts
 
-<div class="hobby-card hobby-card--wide" markdown="1">
-### 🥾 Hiking
-Places I have hiked include [the Great Wall](https://en.wikipedia.org/wiki/Great_Wall_of_China) (Beijing, China), [Diamond Head State Monument](https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/) (Honolulu, Hawaii), [Crown Point](https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=108) (Portland, Oregon), [Taihang Mountain](https://en.wikipedia.org/wiki/Taihang_Mountains) (Henan, China), and [Enshi Grand Canyon](https://en.wikipedia.org/wiki/Enshi_Grand_Canyon) (Hubei, China).
-</div>
+Some of my favorite artists are [Suzanne Valadon](https://en.wikipedia.org/wiki/Suzanne_Valadon), [Edward Hopper](https://historia-arte.com/artistas/edward-hopper), [Vincent van Gogh](https://en.wikipedia.org/wiki/Vincent_van_Gogh), and [Caravaggio](https://en.wikipedia.org/wiki/Caravaggio).
+</section>
 
+<section class="hobby-card" markdown="1">
+## Chinese chess
 
-<div class="hobby-card" markdown="1">
-### ♟️ Board games & chess
-I play **[Chinese chess](https://en.wikipedia.org/wiki/Xiangqi)**, usually casual games with friends in a mobile app.
-</div>
+I play casual games of [xiangqi](https://en.wikipedia.org/wiki/Xiangqi) with friends.
+</section>
 
 </div>
-
 </div>

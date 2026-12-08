@@ -1,77 +1,148 @@
 ---
 permalink: /
-title: ""
-excerpt: ""
-author_profile: true
-redirect_from: 
+title: "Wenyi Mo"
+excerpt: "Research on multimodal agents, preference learning, and reward optimization for generative models."
+author_profile: false
+research_home: true
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
+<header class="research-hero" id="about-me">
+  <div class="research-hero__copy">
+    <p class="research-affiliation">Ph.D. Student in Computer Science · Rutgers University</p>
+    <h1>Wenyi Mo</h1>
+    <p class="research-hero__focus">Multimodal Agents &amp; Generative AI Alignment</p>
+    <p>I evaluate how visual agents maintain task state and develop methods for preference learning and multi-reward optimization in generative models.</p>
+    <p class="research-hero__advisor">Advised by <a href="https://people.cs.rutgers.edu/~dnm/">Dimitris N. Metaxas</a>. M.S. in AI from <a href="http://ai.ruc.edu.cn/english/index.htm">Renmin University of China</a>, advised by <a href="https://gsai.ruc.edu.cn/english/bingsu">Bing Su</a>.</p>
+    <div class="research-hero__links">
+      <a class="research-cv" href="{{ '/files/Wenyi_Mo.pdf' | relative_url }}">Download CV</a>
+      <a href="{{ site.author.googlescholar }}">Google Scholar</a>
+      <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+      <a href="mailto:{{ site.author.email }}">Email</a>
+    </div>
+  </div>
+  <img class="research-hero__portrait" src="{{ '/images/portrait-hiking-2.jpg' | relative_url }}" alt="Wenyi Mo hiking in the mountains" width="720" height="960" fetchpriority="high">
+</header>
 
-<span class='anchor' id='about-me'></span>
+<h2 class="research-heading" id="publications">Selected Publications</h2>
 
-<!-- I'm a in-coming phd student at Rutgers University, where I am advised by Prof. [Dimitris N. Metaxas](https://people.cs.rutgers.edu/~dnm/) I got master degree at [Renmin University of China](http://ai.ruc.edu.cn/english/index.htm), where I am advised by [Bing Su](https://gsai.ruc.edu.cn/english/bingsu). I earned my B.E. from South China University of Technology. My research focuses on multimodal learning, particularly enhancing user alignment and image controllability in generative models. Recently, I’ve worked on autoregressive and diffusion models, exploring applications like text-to-image generation and preference alignment. You can view my CV [here](https://mowenyii.github.io/files/Wenyi_Mo.pdf). -->
+<div class="research-papers">
 
-<!-- > I am always open for research discussions and collaborations :). Also, I am looking for a potential Ph.D. position enrolling in Fall 2025. Welcome to reach out to me if interested. -->
+<section class="research-topic" aria-labelledby="multimodal-preference-learning">
+<h3 id="multimodal-preference-learning">Multimodal Preference Learning</h3>
+<article class="research-paper" markdown="1">
 
-<!-- , and earned my B.E. from the South China University of Technology -->
+<div class="research-paper__body" markdown="1">
 
-<div class="about-intro" markdown="1">
-I am a CS Ph.D. student at [Rutgers University](https://www.rutgers.edu/), where I am advised by [Prof. Dimitris N. Metaxas](https://people.cs.rutgers.edu/~dnm/). I received my Master’s degree from the [Renmin University of China](http://ai.ruc.edu.cn/english/index.htm), advised by [Prof. Bing Su](https://gsai.ruc.edu.cn/english/bingsu).
-My research focuses on generative models and reinforcement learning for alignment and controllable optimization. I am particularly interested in applying RL-based fine-tuning to large (vision-)language models.
-You can find my CV [here](https://mowenyii.github.io/files/Wenyi_Mo.pdf).
+<span class="research-venue">NeurIPS 2026</span> <span class="research-venue-detail">Main-track poster</span>
+
+#### Learning Preference Representations for Preference-Conditioned Image Generation
+
+PrefGen learns visual preferences from examples and conditions diffusion models on those preferences.
+
+<span class="research-authors">**Wenyi Mo**, Tianyu Zhang, Yalong Bai, Ligong Han, Ying Ba, Dimitris N. Metaxas</span>
+
+[Conference paper](https://neurips.cc/virtual/2026/poster/154511) · [Project](https://prefgen.github.io/) · [Dataset](https://huggingface.co/datasets/wenyii/PrefBench) · [arXiv](https://arxiv.org/abs/2512.06020)
+
 </div>
 
+<div class="research-paper__image"><a href="{{ '/images/prefgen.png' | relative_url }}" aria-label="View the PrefGen method figure at full size"><img src="{{ '/images/prefgen.png' | relative_url }}" alt="PrefGen diagram showing how multimodal preference representations condition image generation" width="2022" height="714"></a></div>
+  </article>
+</section>
 
-<!-- <span style="color:red">I am currently looking for Research Intern positions for Summer 2026.</span>  -->
+<section class="research-topic" aria-labelledby="visual-agent-evaluation">
+<h3 id="visual-agent-evaluation">Visual Agents &amp; Reliability</h3>
+<article class="research-paper" markdown="1">
 
+<div class="research-paper__body" markdown="1">
 
+<span class="research-venue">WACV 2027</span> <span class="research-venue-detail">Accepted</span>
 
-# 🔥 News
-- *04/2026*: 🎉 One co-authored paper accepted to ICML 2026.
-- *06/2025*: 🎉 [One co-authored paper](https://github.com/BarretBa/ICTHP) about Text-to-Image generation accepted to ICCV 2025.
-- *01/2025*: 🎉 One co-authored paper about vision-language models accepted to Neural Networks 2025.
-- *11/2024*: 🎉 Recognized as a [top reviewer at NeurIPS 2024](https://neurips.cc/Conferences/2024/ProgramCommittee#top-reviewers).
-- *10/2024*: 🎉 One first-authored paper about image editing accepted to WACV 2025.
-- *02/2024*: 🎉 One first-authored paper about Text-to-Image generation accepted to CVPR 2024.
+#### Answer Agreement Is Not State Integrity: A Benchmark for Silent State Corruption in Visual Agents
+
+A benchmark for silent state corruption in visual agents, where answers can agree even when task state has changed.
+
+<span class="research-authors">**Wenyi Mo**, Dimitris N. Metaxas</span>
+
+[Conference listing](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers) · [Code](https://github.com/Mowenyii/PathBench)
+
+</div>
+
+<div class="research-paper__image"><a href="{{ '/images/WACV27.pdf' | relative_url }}" aria-label="Open the WACV benchmark figure as a PDF"><img src="{{ '/images/wacv27-figure.png' | relative_url }}" alt="WACV benchmark example comparing canonical and reversed object order and showing how silent state corruption affects a later query" width="1200" height="471" loading="lazy"></a></div>
+  </article>
+</section>
+
+<section class="research-topic" aria-labelledby="reward-optimization">
+<h3 id="reward-optimization">Reward Modeling &amp; Optimization</h3>
+<article class="research-paper" markdown="1">
+
+<div class="research-paper__body" markdown="1">
+
+<span class="research-venue">ICML 2026</span>
+
+#### Pareto-Guided Optimal Transport for Multi-Reward Alignment
+
+Uses prompt-specific Pareto frontiers to balance competing reward signals in text-to-image generation.
+
+<span class="research-authors">Ying Ba, Tianyu Zhang, Mohan Zhou, Yalong Bai, **Wenyi Mo**, Guiwei Zhang, Bing Su, Ji-Rong Wen</span>
+
+[Paper](https://proceedings.mlr.press/v306/ba26a.html) · [arXiv](https://arxiv.org/abs/2605.13155)
+
+</div>
+
+<div class="research-paper__image"><a href="{{ '/images/icml26-figure.png' | relative_url }}" aria-label="View the ICML qualitative comparison at full size"><img src="{{ '/images/icml26-figure.png' | relative_url }}" alt="ICML qualitative comparison of text-to-image outputs across reward optimization methods" width="1132" height="520" loading="lazy"></a></div>
+  </article>
+</section>
+
+</div>
+
+## News
+{: .research-heading}
+
+- **Oct 2026** · Recognized as a **NeurIPS 2026 Top Reviewer** for the main track.
+- **Oct 2026** · Our benchmark for silent state corruption in visual agents was accepted to **WACV 2027**.
+- **Sep 2026** · PrefGen was accepted to **NeurIPS 2026** as a main-track poster.
+- **May 2026** · Received the **ICML 2026 Silver Reviewer Award**.
+- **Apr 2026** · Our work on multi-reward alignment was accepted to **ICML 2026**.
 {: .news-list}
 
-<!-- - *09/2022*: 🎉 One co-authored paper accepted to NeurIPS 2022. -->
+<h2 class="research-heading" id="earlier-work">Earlier Work</h2>
 
-
-
-# 📝 Publications 
-
-
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/prefgen.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2025</div><img src='images/ICCV25-2.png' loading="lazy" alt="" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[PrefGen: Multimodal Preference Learning for Preference-Conditioned Image Generation](https://arxiv.org/pdf/2512.06020)
+[Enhancing Reward Models for High-quality Image Generation: Beyond Text-Image Alignment](https://arxiv.org/abs/2507.19002)
 
-**Wenyi Mo**, Tianyu Zhang, Yalong Bai, Ligong Han, Ying Ba, Dimitris N. Metaxas. 
+Ying Ba, Tianyu Zhang, Yalong Bai, **Wenyi Mo**, Tao Liang, Bing Su, Ji-Rong Wen.
 
-[arXiv](https://arxiv.org/abs/2512.06020) / [Project](https://prefgen.github.io/)
+<span class="venue-tag">ICCV 2025</span> [![](https://img.shields.io/github/stars/BarretBa/ICTHP?style=social&label=Code+Stars)](https://github.com/BarretBa/ICTHP)
+
 
 </div>
 </div>
 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">WACV 2025</div><img src='images/wacv.png' loading="lazy" alt="" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2024</div><img src='images/DF_example.png' alt="sym" width="100%"></div></div>
+[Uniform Attention Maps: Boosting Image Fidelity in Reconstruction and Editing](https://arxiv.org/abs/2411.19652)
+
+**Wenyi Mo**, Tianyu Zhang, Yalong Bai, Bing Su<sup>✉</sup>, Ji-Rong Wen.
+
+<span class="venue-tag">WACV 2025</span> [![](https://img.shields.io/github/stars/Mowenyii/Uniform-Attention-Maps?style=social&label=Code+Stars)](https://github.com/Mowenyii/Uniform-Attention-Maps)
+
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2024</div><img src='images/DF_example.png' loading="lazy" alt="" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Dynamic Prompt Optimizing for Text-to-Image Generation](https://openaccess.thecvf.com/content/CVPR2024/papers/Mo_Dynamic_Prompt_Optimizing_for_Text-to-Image_Generation_CVPR_2024_paper.pdf)
 
-**Wenyi Mo**, Tianyu Zhang, Yalong Bai, Bing Su<sup>✉</sup>, Ji-Rong Wen, Qing Yang. 
+**Wenyi Mo**, Tianyu Zhang, Yalong Bai, Bing Su<sup>✉</sup>, Ji-Rong Wen, Qing Yang.
 
 <span class="venue-tag">CVPR 2024</span> [![](https://img.shields.io/github/stars/Mowenyii/PAE?style=social&label=Code+Stars)](https://github.com/Mowenyii/PAE)
 
@@ -79,114 +150,74 @@ You can find my CV [here](https://mowenyii.github.io/files/Wenyi_Mo.pdf).
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">WACV 2025</div><img src='images/wacv.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+## Conference Presentations
+{: .research-heading}
+- *10/2025*, Poster Presentation @ ICCV Honolulu, Hawaiʻi.
+- *06/2024*, Poster Presentation @ CVPR Seattle, Washington.
 
-[Uniform Attention Maps: Boosting Image Fidelity in Reconstruction and Editing](https://arxiv.org/abs/2411.19652)
-
-**Wenyi Mo**, Tianyu Zhang, Yalong Bai, Bing Su<sup>✉</sup>, Ji-Rong Wen. 
-
-<span class="venue-tag">WACV 2025</span> [![](https://img.shields.io/github/stars/Mowenyii/Uniform-Attention-Maps?style=social&label=Code+Stars)](https://github.com/Mowenyii/Uniform-Attention-Maps) 
-
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2025</div><img src='images/ICCV25-2.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Enhancing Reward Models for High-quality Image Generation: Beyond Text-Image Alignment](https://arxiv.org/abs/2507.19002)
-
-Ying Ba, Tianyu Zhang, Yalong Bai, **Wenyi Mo**, Tao Liang, Bing Su, Ji-Rong Wen. 
-
-<span class="venue-tag">ICCV 2025</span> [![](https://img.shields.io/github/stars/BarretBa/ICTHP?style=social&label=Code+Stars)](https://github.com/BarretBa/ICTHP) 
-
-
-</div>
-</div>
-
-
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/under_review.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[User-Specific Preference Prediction on Generated Images](https://mowenyii.github.io/files/25_wenyi_arxiv.pdf)
-
-**Wenyi Mo**, Tianyu Zhang, Yalong Bai, Jieqiong Liu, Bing Su<sup>✉</sup>, Biye Li, Ji-Rong Wen. 
-
-</div>
-</div> -->
-
-
-
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NN 2025</div><img src='images/nn25_CPKP.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Supporting Vision-Language Model Few-Shot Inference with Confounder-Pruned knowledge Prompt](https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4909583)
-
-Jiangmeng Li, **Wenyi Mo**, Fei Song, Chuxiong Sun, Wenwen Qiang, Bing Su, and Changwen Zheng. 
-
-<span style="color:red">(Neural Networks 2025)</span>  [![](https://img.shields.io/github/stars/Mowenyii/CPKP?style=social&label=Code+Stars)](https://github.com/Mowenyii/CPKP) 
-
-
-</div>
-</div> -->
-
-
-
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2022</div><img src='images/neurips22.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[MetaMask: Revisiting Dimensional Confounder for Self-Supervised Learning](https://papers.neurips.cc/paper_files/paper/2022/file/fb575ab4d882a4c734641155a5f30911-Paper-Conference.pdf)
-
- Jiangmeng Li\*, Wenwen Qiang\*, Yanan Zhang, **Wenyi Mo**, Changwen Zheng, Bing Su<sup>✉</sup>, and Hui Xiong. 
- 
-  <span style="color:red">(NeurIPS 2022, Spotlight)</span>  [![](https://img.shields.io/github/stars/jiangmengli/metamask?style=social&label=Code+Stars)](https://github.com/jiangmengli/metamask)
-
-</div>
-</div> -->
-
-
-# 👩‍🏫 Invited Talks
-- *10/2025*, Poster Presentation @ ICCV Honolulu, Hawaiʻi. 
-- *06/2024*, Poster Presentation @ CVPR Seattle, Washington. 
-
-# 🎖 Honors and Awards
-- ICML 2026 Silver Reviewer Award
+## Honors and Awards
+{: .research-heading}
 - ICCV 2025 Travel Support Award
-- Top Reviewer at NeurIPS 2024
 - Merit Graduated Student of Renmin University of China.
 <!-- - Renmin University of China Scholarship.  -->
 <!-- - China National Encouragement Scholarship, (Top 3%).  -->
-- China National Scholarship, (Top 1%). 
+- China National Scholarship, (Top 1%).
 
 
-# 👩‍💻 Academic Services
-- Conference Reviewer: NeurIPS ([2024](https://neurips.cc/Conferences/2024/ProgramCommittee#top-reviewers), [2025](https://neurips.cc/Conferences/2025/ProgramCommittee)), ICLR ([2025](https://iclr.cc/Conferences/2025/ProgramCommittee), [2026](https://iclr.cc/Conferences/2026/ProgramCommittee)), AISTATS (2025, 2026), CVPR ([2025](https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee), 2026), [WACV 2025](https://csdl-downloads.ieeecomputer.org/proceedings/wacv/2025/1083/00/108300z185.pdf?Expires=1761594373&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jc2RsLWRvd25sb2Fkcy5pZWVlY29tcHV0ZXIub3JnL3Byb2NlZWRpbmdzL3dhY3YvMjAyNS8xMDgzLzAwLzEwODMwMHoxODUucGRmIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzYxNTk0MzczfX19XX0_&Signature=xWEIEU8VRX6B9EVfW2msdOVeJCor35fOWCReEAQgmqinXwyXbWapMGLXmzOslDvW~eHi93q5wfZOjQcb6gm0EyuwAsw-RA5qaQD57syMdQFwd6xYmsN7mt-REJZquBS45c670Ldu3FNFwAOR92xqPyIdRLuObZ~70pwQjEFNkD2SEmDCijJCh9ZVu5fDvh72eca5ax9TbUMj1LExVRBoB295HS5KJasYT2rQFVI740JUsRSaMxunfERTObJ7DRSb92qFA1q~EvmChTSPQmlYyTIUXGcxbHR3VYkwjBmPdncKjkK3FSV2WFos55jaPJrWNEUTp6x8PVFTJ-mK-4Ph~g__&Key-Pair-Id=K12PMWTCQBDMDT),  [ICML 2025](https://icml.cc/Conferences/2025/ProgramCommittee), [ICCV 2025](https://iccv.thecvf.com/Conferences/2025/ProgramCommittee), AAAI 2026, BMVC 2026.
-- Journal Reviewer:  IEEE Transactions on Multimedia, International Journal of Image and Graphics, Scientific Reports.
+## Academic Service
+{: .research-heading}
 
-# 📖 Education
+### Reviewer Recognition
+
+- **NeurIPS 2026 Top Reviewer**, Main Track
+- **ICML 2026 Silver Reviewer Award**
+- **NeurIPS 2024 Top Reviewer** · [Official recognition](https://neurips.cc/Conferences/2024/ProgramCommittee#top-reviewers)
+
+### Conference and Journal Reviewing
+
+- **Machine learning** · NeurIPS ([2024](https://neurips.cc/Conferences/2024/ProgramCommittee), [2025](https://neurips.cc/Conferences/2025/ProgramCommittee), [2026](https://neurips.cc/Conferences/2026/ProgramCommittee)), ICML ([2025](https://icml.cc/Conferences/2025/ProgramCommittee), [2026](https://icml.cc/Conferences/2026/ProgramCommittee)), ICLR ([2025](https://iclr.cc/Conferences/2025/ProgramCommittee), [2026](https://iclr.cc/Conferences/2026/ProgramCommittee), 2027), AISTATS (2025–2027), AAAI (2026, 2027).
+- **Computer vision** · CVPR ([2025](https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee), 2026), WACV (2025, 2027), [ICCV 2025](https://iccv.thecvf.com/Conferences/2025/ProgramCommittee), BMVC 2026, ECCV Workshop (2026).
+- **Journals** · IEEE Transactions on Multimedia, International Journal of Image and Graphics, Scientific Reports.
+
+## Education
+{: .research-heading}
 - *09/2025 – present*, Ph.D. in Computer Science, [Rutgers University](https://www.rutgers.edu/), New Brunswick, NJ. Advised by [Prof. Dimitris N. Metaxas](https://people.cs.rutgers.edu/~dnm/).
 - *08/2022 – 06/2025*, Master’s in Artificial Intelligence, [Renmin University of China](http://ai.ruc.edu.cn/english/index.htm), Beijing. Advised by [Prof. Bing Su](https://gsai.ruc.edu.cn/english/bingsu).
 - *08/2018 – 06/2022*, B.E. in Computer Science, [South China University of Technology](https://www.scut.edu.cn/en/), Guangzhou.
 
 
 
-# 💻 Internships
-- *03/2024 - 09/2025*, In2X, Beijing, China.
-- *01/2024 - 03/2024*, Bytedance Seed, Shanghai, China.
-- *09/2023 - 01/2024*, Du Xiaoman Technology, Beijing, China.
-<!-- - *01/2022 - 03/2022*, Jingdong Exploration Research Institute, Beijing, China. -->
-
-
-
+## Internships
+{: .research-heading}
+<ul class="internship-list">
+  <li>
+    <span class="internship-logo"><img src="{{ '/images/companies/meta.svg' | relative_url }}" alt="" width="34" height="34" loading="lazy"></span>
+    <div><strong>Meta</strong><span>Research Scientist Intern</span></div>
+    <div class="internship-meta"><span>May–Nov 2026</span><span>Menlo Park, CA</span></div>
+  </li>
+  <li>
+    <span class="internship-logo internship-wordmark" aria-hidden="true">In2X</span>
+    <div><strong>In2X</strong><span>Research Intern</span></div>
+    <div class="internship-meta"><span>Mar 2024 – Sep 2025</span><span>Beijing, China</span></div>
+  </li>
+  <li>
+    <span class="internship-logo"><img src="{{ '/images/companies/bytedance.svg' | relative_url }}" alt="" width="34" height="34" loading="lazy"></span>
+    <div><strong>ByteDance Seed</strong><span>Research Intern</span></div>
+    <div class="internship-meta"><span>Jan–Mar 2024</span><span>Shanghai, China</span></div>
+  </li>
+  <li>
+    <span class="internship-logo"><img src="{{ '/images/companies/duxiaoman.png' | relative_url }}" alt="" width="34" height="34" loading="lazy"></span>
+    <div><strong>Du Xiaoman Technology</strong><span>Research Intern</span></div>
+    <div class="internship-meta"><span>Sep 2023 – Jan 2024</span><span>Beijing, China</span></div>
+  </li>
+</ul>
 
 <link rel="stylesheet" href="/assets/css/gallery.css">
 
 <span class='anchor' id='gallery'></span>
 
-# 📸 Conference Gallery
-
-Here are some photos from conferences and academic events I've attended:
+## Conference Gallery
+{: .research-heading}
 
 <div class="photo-gallery">
   <div class="gallery-container">
